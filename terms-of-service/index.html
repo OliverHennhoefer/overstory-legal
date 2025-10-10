@@ -1,41 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Vaultly - Terms of Service</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <title>Terms of Service | Vaultly</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Terms of Service for Vaultly">
   <style>
+    :root { color-scheme: light dark; }
     body {
-      font-family: Arial, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px 60px;
       line-height: 1.6;
-      margin: 20px;
-      padding: 0;
-      color: #333;
+      color: #1f2328;
       background: #fff;
     }
-    h1, h2 {
-      color: #2c3e50;
+    @media (prefers-color-scheme: dark) {
+      body { color: #e6edf3; background: #0d1117; }
+      hr { border-top-color: #30363d; }
+      a { color: #58a6ff; }
     }
-    h1 {
-      border-bottom: 2px solid #ccc;
-      padding-bottom: 10px;
+    h1, h2 { line-height: 1.25; }
+    h1 { text-align: center; margin: 16px 0 24px; }
+    .muted { color: #57606a; font-size: 0.95rem; }
+    @media (prefers-color-scheme: dark) { .muted { color: #8b949e; } }
+    a { color: #0969da; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    hr { border: 0; border-top: 1px solid #d0d7de; margin: 28px 0; }
+    ul { padding-left: 20px; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .box {
+      border: 1px solid #d0d7de;
+      border-radius: 8px;
+      padding: 16px;
+      background: #f6f8fa;
     }
+    @media (prefers-color-scheme: dark) {
+      .box { border-color: #30363d; background: #161b22; }
+    }
+    .small { font-size: 0.95rem; }
+    .section-num { font-feature-settings: "tnum" 1; }
   </style>
 </head>
 <body>
 
-  <h1>Terms of Service</h1>
-  <p><strong>Effective Date:</strong> [Insert Effective Date]</p>
+  <h1>Terms of Service for Vaultly</h1>
+  <p class="muted"><strong>Effective Date:</strong> <span class="muted">[Insert Effective Date]</span></p>
 
-  <p>Welcome to <strong>Vaultly</strong>. These Terms of Service ("Terms") govern your use of the Vaultly mobile application ("App"), owned and operated by [Your Full Name or Pseudonym] ("we", "us", or "our"), based in Germany.</p>
+  <p>Welcome to <strong>Vaultly</strong>. These Terms of Service ("Terms") govern your use of the Vaultly mobile application ("App"), owned and operated by <span class="muted">[Your Full Name or Pseudonym]</span> ("we", "us", or "our"), based in Germany.</p>
 
   <p>By downloading, installing, or using the App, you agree to be bound by these Terms. If you do not agree to these Terms, do not use the App.</p>
 
-  <h2>1. Use of the App</h2>
+  <hr>
+
+  <h2 class="section-num">1. Use of the App</h2>
   <p>Vaultly is a mobile application designed to help users track their financial asset classes and monitor their performance over time. You may use the App for your personal, non-commercial use, subject to these Terms.</p>
 
-  <h2>2. User Data and Privacy</h2>
-  <p>Vaultly uses Apple’s CloudKit to store the following user-specific data:</p>
+  <hr>
+
+  <h2 class="section-num">2. User Data and Privacy</h2>
+  <p>Vaultly uses Apple's CloudKit to store the following user-specific data:</p>
   <ul>
     <li>Asset classes created by the user</li>
     <li>Tracking of values over time</li>
@@ -43,47 +68,72 @@
     <li>Selected base currency</li>
   </ul>
   <p>This data is private to each user and not shared publicly. No user registration is required to use the App.</p>
-  <p>Please refer to our <a href="#">Privacy Policy</a> for more information on how your data is collected and used.</p>
+  <p>Please refer to our <a href="../privacy-policy/">Privacy Policy</a> for more information on how your data is collected and used.</p>
 
-  <h2>3. Monetization and Subscription</h2>
+  <hr>
+
+  <h2 class="section-num">3. Monetization and Subscription</h2>
   <p>Vaultly is offered under a freemium model:</p>
   <ul>
     <li><strong>Free Tier:</strong> Users can create up to 3 asset classes.</li>
     <li><strong>Paid Tier:</strong> Users can unlock the ability to create unlimited asset classes through a one-time in-app purchase or subscription.</li>
   </ul>
-  <p>All payments are processed through Apple’s in-app purchase system and subject to Apple’s terms and conditions. Prices and features are subject to change.</p>
+  <p>All payments are processed through Apple's in-app purchase system and subject to Apple's terms and conditions. Prices and features are subject to change.</p>
 
-  <h2>4. Scope of License</h2>
+  <hr>
+
+  <h2 class="section-num">4. Scope of License</h2>
   <p>Vaultly is licensed, not sold, to you. Subject to your compliance with these Terms, we grant you a limited, non-exclusive, non-transferable, revocable license to use the App for personal use on any Apple-branded product that you own or control.</p>
 
-  <h2>5. Consent to Use of Data</h2>
+  <hr>
+
+  <h2 class="section-num">5. Consent to Use of Data</h2>
   <p>By using the App, you agree that we may collect and use technical data and related information, including but not limited to technical information about your device, system and application software, and peripherals, that is gathered periodically to facilitate software updates and support.</p>
 
-  <h2>6. Termination</h2>
+  <hr>
+
+  <h2 class="section-num">6. Termination</h2>
   <p>We may terminate or suspend your access to the App at any time, without prior notice or liability, for any reason, including if you breach the Terms.</p>
 
-  <h2>7. External Services</h2>
+  <hr>
+
+  <h2 class="section-num">7. External Services</h2>
   <p>Vaultly does not integrate with or rely on third-party services outside Apple infrastructure (e.g., CloudKit).</p>
 
-  <h2>8. No Warranty</h2>
-  <p>Vaultly is provided on an “AS IS” and “AS AVAILABLE” basis. We make no warranties, expressed or implied, and hereby disclaim all other warranties including, without limitation, implied warranties of merchantability or fitness for a particular purpose.</p>
+  <hr>
 
-  <h2>9. Limitation of Liability</h2>
+  <h2 class="section-num">8. No Warranty</h2>
+  <p>Vaultly is provided on an "AS IS" and "AS AVAILABLE" basis. We make no warranties, expressed or implied, and hereby disclaim all other warranties including, without limitation, implied warranties of merchantability or fitness for a particular purpose.</p>
+
+  <hr>
+
+  <h2 class="section-num">9. Limitation of Liability</h2>
   <p>To the maximum extent permitted by applicable law, we shall not be liable for any indirect, incidental, special, or consequential damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data.</p>
 
-  <h2>10. Export Compliance</h2>
+  <hr>
+
+  <h2 class="section-num">10. Export Compliance</h2>
   <p>You may not use or otherwise export or re-export the App except as authorized by United States law and the laws of the jurisdiction in which the App was obtained.</p>
 
-  <h2>11. Commercial Items</h2>
+  <hr>
+
+  <h2 class="section-num">11. Commercial Items</h2>
   <p>If the App is being used by a government entity, it is provided as a "Commercial Item" as defined in applicable laws and regulations.</p>
 
-  <h2>12. Governing Law and Jurisdiction</h2>
-  <p>These Terms shall be governed by the laws of the <strong>Federal Republic of Germany</strong>, without regard to conflict of law principles. Any disputes arising under or in connection with these Terms shall be subject to the exclusive jurisdiction of the courts located in [Your City], Germany.</p>
+  <hr>
 
-  <h2>13. Contact Information</h2>
-  <p>If you have any questions about these Terms, please contact us at:</p>
-  <p>Email: <a href="mailto:your@email.com">your@email.com</a><br>
-  Address: [Insert Mailing Address]</p>
+  <h2 class="section-num">12. Governing Law and Jurisdiction</h2>
+  <p>These Terms shall be governed by the laws of the <strong>Federal Republic of Germany</strong>, without regard to conflict of law principles. Any disputes arising under or in connection with these Terms shall be subject to the exclusive jurisdiction of the courts located in <span class="muted">[Your City]</span>, Germany.</p>
+
+  <hr>
+
+  <h2 class="section-num">13. Contact Information</h2>
+  <div class="box small">
+    <p>If you have any questions about these Terms, please contact us at:</p>
+    <p><strong>Email:</strong> <a href="mailto:your@email.com">your@email.com</a><br>
+       <strong>Address:</strong> <span class="muted">[Insert Mailing Address]</span>
+    </p>
+  </div>
 
 </body>
 </html>
